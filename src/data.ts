@@ -1,13 +1,14 @@
 import type { Tri } from "./i18n";
 
 export const IMG = {
-  veneersBefore: "https://image.qwenlm.ai/generated-images/4ff1be5b-133b-4a35-8884-52f9ca7e0efa/_result.png",
-  veneersAfter: "https://image.qwenlm.ai/generated-images/cb0504c8-0ea0-4d83-8d6f-41e5767a9426/_result.png",
-  implantBefore: "https://image.qwenlm.ai/generated-images/41b87afe-db71-43c3-8b25-890182bd7208/_result.png",
-  implantAfter: "https://image.qwenlm.ai/generated-images/950c9dfd-c50a-4009-86ff-7e423eda843c/_result.png",
-  alignersBefore: "https://image.qwenlm.ai/generated-images/8362cdf0-b603-4b85-85eb-384758872256/_result.png",
-  alignersAfter: "https://image.qwenlm.ai/generated-images/ab2d43e7-7214-4472-bdde-a4642b7bc942/_result.png",
-  clinic: "https://image.qwenlm.ai/generated-images/c7c18540-adac-42d8-ac0a-af576f56557a/_result.png",
+  veneersBefore: "https://image.qwenlm.ai/generated-images/cda4384c-56d7-44c6-9b1b-c131a77c11b5/_result.png",
+  veneersAfter: "https://image.qwenlm.ai/generated-images/16ec485c-650c-4fce-84b7-7497e40f892a/_result.png",
+  implantBefore: "https://image.qwenlm.ai/generated-images/2b29fe83-8c41-4b34-9857-696cfdc68a88/_result.png",
+  implantAfter: "https://image.qwenlm.ai/generated-images/b27de31b-c27b-4aa1-bcb5-113016b7720d/_result.png",
+  alignersBefore: "https://image.qwenlm.ai/generated-images/25abd9f3-fcae-4293-b663-beb603887fbe/_result.png",
+  alignersAfter: "https://image.qwenlm.ai/generated-images/12fa6947-a1fe-47cf-8b7a-3a5a7c90dade/_result.png",
+  clinic: "https://image.qwenlm.ai/generated-images/86be74c8-a139-4e02-a3da-a9e63b303063/_result.png",
+  tourPano: "https://image.qwenlm.ai/generated-images/31fba265-0f94-4ad8-8a78-a3f5343cd883/_result.png",
 };
 
 export type ServiceId = "cosmetic" | "implants" | "aligners" | "whitening" | "pediatric";
